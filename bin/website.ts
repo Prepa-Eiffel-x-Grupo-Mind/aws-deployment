@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 import 'source-map-support/register';
-import * as cdk from 'aws-cdk-lib';
-import { AwsStack } from '../lib/aws-stack';
+import * as CDK from "@aws-cdk/core";
+import { TheCathedralStaticWebsiteStack } from '../lib/the-cathedral-website-stack';
 
-const app = new cdk.App();
-new AwsStack(app, 'AwsStack', {
+const app = new CDK.App();
+new TheCathedralStaticWebsiteStack(app, 'TheCathedralStaticWebsiteStack', {
   /* If you don't specify 'env', this stack will be environment-agnostic.
    * Account/Region-dependent features and context lookups will not work,
    * but a single synthesized template can be deployed anywhere. */
